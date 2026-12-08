@@ -1,4 +1,4 @@
-# Corporate Employee Database & SQL Reporting System
+# Corporate Employee Database and SQL Reporting System
 
 ## Project Overview
 
